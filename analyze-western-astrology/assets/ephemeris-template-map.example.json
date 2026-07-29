@@ -1,0 +1,20 @@
+{
+  "locale": "zh-CN",
+  "targets": [
+    {
+      "dataset": "daily",
+      "sheet": "年度星历",
+      "start_cell": "A2",
+      "clear_range": "A2:M500",
+      "include_headers": false,
+      "columns": [
+        {"field": "date_local", "header": "日期"},
+        {"field": "Sun.position", "header": "太阳"},
+        {"field": "Moon.position", "header": "月亮"},
+        {"field": "Mercury.position", "header": "水星"},
+        {"field": "Venus.position", "header": "金星"},
+        {"field": "Mars.position", "header": "火星"}
+      ]
+    }
+  ]
+}

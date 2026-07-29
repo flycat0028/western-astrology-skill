@@ -1,0 +1,4 @@
+interface:
+  display_name: "西方占星分析"
+  short_description: "读取星盘截图并分析本命、返照、行运、生时校正与定时报告"
+  default_prompt: "使用 $analyze-western-astrology 读取我的出生资料或星盘截图，先确认分析框架，再进行西方占星解读。"

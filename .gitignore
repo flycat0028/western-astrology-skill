@@ -1,0 +1,22 @@
+# Local working data and generated artifacts
+/work/
+/outputs/
+/github-upload/
+
+# Local notes may contain personal birth data
+/爱星盘固定入口.md
+
+# Python caches
+__pycache__/
+*.py[cod]
+node_modules/
+
+# Generated ephemeris files
+ephemeris-output/
+*.xlsx.inspect.ndjson
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

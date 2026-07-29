@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "session_id": "anonymous-example",
+  "created_at": "2026-07-29T12:00:00+08:00",
+  "updated_at": "2026-07-29T12:00:00+08:00",
+  "birth_data": {
+    "date": "2000-01-01",
+    "time": "12:00",
+    "time_range": null,
+    "time_source": "birth_certificate",
+    "accuracy_minutes": 5,
+    "place": "Example City, Country",
+    "timezone": "+08:00",
+    "dst": false
+  },
+  "request": {
+    "services": ["natal"],
+    "topics": ["career"],
+    "period_start": null,
+    "period_end": null
+  },
+  "charts": [
+    {
+      "chart_id": "natal-placidus",
+      "chart_type": "natal",
+      "house_system": "Placidus",
+      "zodiac": "tropical",
+      "event_time": "2000-01-01T12:00:00+08:00",
+      "location": "Example City, Country",
+      "valid_from": null,
+      "valid_until": null,
+      "retrieved_at": "2026-07-29T12:00:00+08:00",
+      "source": {
+        "kind": "software",
+        "name": "requested chart software",
+        "url": null,
+        "artifacts": []
+      },
+      "points": [
+        {
+          "name": "Sun",
+          "sign": "Capricorn",
+          "degree": 10,
+          "minute": 0,
+          "longitude": 280.0,
+          "house": 9,
+          "retrograde": false,
+          "confidence": "high"
+        }
+      ],
+      "cusps": [],
+      "aspects": [],
+      "missing_fields": ["example intentionally incomplete"],
+      "validation": {
+        "status": "PARTIAL",
+        "notes": ["Anonymous format example only; not suitable for interpretation."]
+      }
+    }
+  ],
+  "conflicts": [],
+  "freshness_checked_at": "2026-07-29T12:00:00+08:00"
+}

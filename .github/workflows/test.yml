@@ -1,0 +1,26 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Run Python regression tests
+        run: python -m unittest discover -s analyze-western-astrology/tests -v
+      - name: Check Python syntax
+        run: python -m compileall -q analyze-western-astrology/scripts
+      - name: Check JavaScript syntax
+        run: |
+          node --check analyze-western-astrology/scripts/build_ephemeris_workbook.mjs
+          node --check analyze-western-astrology/scripts/fill_ephemeris_template.mjs
+          node --check analyze-western-astrology/scripts/verify_ephemeris_workbook.mjs
